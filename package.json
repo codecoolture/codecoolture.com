@@ -41,7 +41,7 @@
     "feed": "5.2.1",
     "marked": "17.0.6",
     "prettier": "3.10.2",
-    "start-server-and-test": "2.1.5",
+    "start-server-and-test": "3.0.13",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
     "vite-tsconfig-paths": "6.1.1",
