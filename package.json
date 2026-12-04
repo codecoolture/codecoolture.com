@@ -49,11 +49,11 @@
     "vitest": "^4.1.11"
   },
   "scripts": {
-    "analyze": "yarn lint && yarn typecheck",
-    "build": "yarn build:rss && next build",
-    "build:rss": "NODE_ENV=development yarn ts:exec ./bin/rss/index.ts",
-    "ci:test": "yarn test",
-    "ci:test:acc": "yarn build && yarn start-server-and-test start 3000 'cypress run'",
+    "analyze": "npm run lint && npm run typecheck",
+    "build": "npm run build:rss && next build",
+    "build:rss": "NODE_ENV=development npm run ts:exec -- ./bin/rss/index.ts",
+    "ci:test": "npm test",
+    "ci:test:acc": "npm run build && start-server-and-test start 3000 'cypress run'",
     "cy:open": "start-server-and-test dev 3000 'cypress open'",
     "cy:run": "start-server-and-test dev 3000 'cypress run'",
     "dev": "next dev",
