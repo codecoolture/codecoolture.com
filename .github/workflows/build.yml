@@ -8,9 +8,9 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: "24.16.0"
-          cache: "yarn"
-      - run: "yarn install"
-      - run: "yarn analyze"
+          cache: "npm"
+      - run: "npm ci"
+      - run: "npm run analyze"
   test:
     needs: analyze
     runs-on: ubuntu-latest
@@ -19,9 +19,9 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: "24.16.0"
-          cache: "yarn"
-      - run: "yarn install"
-      - run: "yarn ci:test"
+          cache: "npm"
+      - run: "npm ci"
+      - run: "npm run ci:test"
 
   test_acceptance:
     needs: analyze
@@ -31,6 +31,6 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: "24.16.0"
-          cache: "yarn"
-      - run: "yarn install"
-      - run: "yarn ci:test:acc"
+          cache: "npm"
+      - run: "npm ci"
+      - run: "npm run ci:test:acc"
